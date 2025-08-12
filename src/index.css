@@ -280,3 +280,9 @@ body {
     opacity: 0.8;
   }
 }
+
+@media (max-width<=786px){
+  .zex{
+    opacity: 1;
+  }
+}

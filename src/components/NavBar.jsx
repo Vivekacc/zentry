@@ -82,7 +82,7 @@ const NavBar = () => {
               ))}
             </div>
           </div>
-          <button onClick={toggleAudioIndicator} className="ml-10 flex items-center space-x-0.5">
+          <button onClick={toggleAudioIndicator} title='audio' className="ml-10 flex items-center space-x-0.5">
             <audio ref={audioElementRef}
                    className='hidden'
                    src='/audio/loop.mp3'
